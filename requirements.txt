@@ -1,0 +1,6 @@
+langgraph
+langchain
+streamlit
+pydantic
+psycopg[binary]
+python-dotenv
